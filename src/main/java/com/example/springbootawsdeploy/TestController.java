@@ -9,11 +9,11 @@ import org.springframework.web.bind.annotation.RestController;
 public class TestController {
     @GetMapping("/data")
     public String getData() {
-        return "Data from VanGuard";
+        return "New Data from VanGuard";
     }
 
     @GetMapping("/message")
     public String getMessage() {
-        return "Message from VanGuard";
+        return "New Message from VanGuard";
     }
 }
