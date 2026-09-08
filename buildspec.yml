@@ -9,7 +9,7 @@ phases:
       # Log in to Amazon ECR
       - aws ecr get-login-password --region us-east-1 | docker login --username AWS --password-stdin 374152831498.dkr.ecr.us-east-1.amazonaws.com
       # Define repository URI and image tag
-      - REPOSITORY_URI=374152831498.dkr.ecr.us-east-1.amazonaws.com/vanguard
+      - REPOSITORY_URI=374152831498.dkr.ecr.us-east-1.amazonaws.com/ujwalrepo
       - IMAGE_TAG=build-$(echo $CODEBUILD_BUILD_ID | awk -F":" '{print $2}')
   build:
     commands:
